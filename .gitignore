@@ -4,3 +4,4 @@ backend/.env
 backend/chroma_db/
 frontend/node_modules/
 frontend/.next/
+backend/uploads/
