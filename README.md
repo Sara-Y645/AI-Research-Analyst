@@ -1,6 +1,6 @@
 # AI Research Analyst
 
-An end-to-end local RAG application for research-style document analysis.
+A local AI research assistant that ingests PDFs, performs multi-query semantic retrieval, generates grounded answers with Ollama, and evaluates answer support using retrieved evidence. An end-to-end local RAG application for research-style document analysis.
 
 ## What It Does
 
